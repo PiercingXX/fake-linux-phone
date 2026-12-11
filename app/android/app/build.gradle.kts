@@ -75,6 +75,14 @@ android {
         }
     }
 
+    // libsocket_hook.so is built from app/assets/socket_hook.c rather than committed as a binary.
+    externalNativeBuild {
+        cmake {
+            path = file("src/main/cpp/CMakeLists.txt")
+            version = "3.22.1"
+        }
+    }
+
     lint {
         abortOnError = false
         checkReleaseBuilds = false
