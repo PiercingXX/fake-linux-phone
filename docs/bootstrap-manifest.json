@@ -1,0 +1,1704 @@
+{
+  "bootstrap": {
+    "release": "bootstrap-2026.07.12-r1+apt.android-7",
+    "url": "https://github.com/termux/termux-packages/releases/tag/bootstrap-2026.07.12-r1%2Bapt.android-7",
+    "file": "bootstrap-aarch64.zip",
+    "sha256": "b6706d470a3e3fcf7cd5c056757c25abd0f61687a40f90ce809289efcc6969fd"
+  },
+  "termux_packages_revision": "ac0c611f678d1e9555e3d394616c3fca9995770d",
+  "packages": [
+    {
+      "package": "apt",
+      "version": "2.8.1-2",
+      "architecture": "aarch64",
+      "homepage": "https://packages.debian.org/apt",
+      "files": 123,
+      "files_sha256": "0c05251ad1e03df93cb4304bbf9d19ab27880e81c14e67914059df4b98ede788",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://salsa.debian.org/apt-team/apt/-/archive/2.8.1/apt-2.8.1.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "87ca18392c10822a133b738118505f7d04e0b31ba1122bf5d32911311cb2dc7e",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/apt",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "attr",
+      "version": "2.5.2-1",
+      "architecture": "aarch64",
+      "homepage": "http://savannah.nongnu.org/projects/attr/",
+      "files": 39,
+      "files_sha256": "5fa47cb5e875fef2edbea36686dd7a0aa8aabb955f9eb0d5cf420610a13b1b6a",
+      "license_files": [
+        "share/doc/attr/CHANGES",
+        "share/doc/attr/COPYING",
+        "share/doc/attr/COPYING.LGPL"
+      ],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "http://download.savannah.gnu.org/releases/attr/attr-2.5.2.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "39bf67452fa41d0948c2197601053f48b3d78a029389734332a6309a680c6c87",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/attr",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "bash",
+      "version": "5.3.9-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/bash/",
+      "files": 138,
+      "files_sha256": "641f2826a927e0fcd554bcfbf1fa9cdc9f781a2ffba20ffd8f20adccfa0a899c",
+      "license_files": [
+        "share/doc/bash/CHANGES",
+        "share/doc/bash/COMPAT",
+        "share/doc/bash/FAQ",
+        "share/doc/bash/INTRO",
+        "share/doc/bash/NEWS",
+        "share/doc/bash/POSIX",
+        "share/doc/bash/RBASH",
+        "share/doc/bash/README",
+        "share/doc/bash/bash.html",
+        "share/doc/bash/bashref.html"
+      ],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/bash/bash-5.3.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/bash",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "bzip2",
+      "version": "1.0.8-8",
+      "architecture": "aarch64",
+      "homepage": "http://www.bzip.org/",
+      "files": 20,
+      "files_sha256": "391265f0a82c6223f3cd7ceb904117e362fd293b94005a198702ff189ab76f9a",
+      "license_files": [],
+      "license": "BSD",
+      "source_urls": [
+        "https://fossies.org/linux/misc/bzip2-1.0.8.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "47fd74b2ff83effad0ddf62074e6fad1f6b4a77a96e121ab421c20a216371a1f",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libbz2",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "ca-certificates",
+      "version": "1:2026.05.14",
+      "architecture": "all",
+      "homepage": "https://curl.se/docs/caextract.html",
+      "files": 8,
+      "files_sha256": "c73ae909401aab5adea6b9601e041aaab4cec0097b47a9d2ef22b4ed0d02ed92",
+      "license_files": [],
+      "license": "MPL-2.0",
+      "source_urls": [
+        "https://curl.se/ca/cacert-$(sed 's/\\./-/g' <<< 2026.05.14).pem"
+      ],
+      "source_urls_complete": false,
+      "source_sha256": "86a1f3366afac7c6f8ae9f3c779ac221129328c43f0ab2b8817eb2f362a5025c",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/ca-certificates",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "command-not-found",
+      "version": "3.5.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/termux/command-not-found",
+      "files": 8,
+      "files_sha256": "fbf17c9bbe5f8f3b60c2aa3212c934b0e1b827e2bd3a9900a2406bdb180d0bd4",
+      "license_files": [],
+      "license": "Apache-2.0",
+      "source_urls": [
+        "https://github.com/termux/command-not-found/archive/refs/tags/v3.5.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "1c3681c9c5046a2f9ecaa250361e78cdc30ba2baabc0dfa11accfb6982721b13",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/command-not-found",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "coreutils",
+      "version": "9.11-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/coreutils/",
+      "files": 215,
+      "files_sha256": "9ebec4ba632c85824f9d7635ba33444f9018a464f9fda19b14ae74729f4b96bc",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/coreutils/coreutils-9.11.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "394024eda0a5955217ceda9cd1201e65dc8fa3aa29c2951135a49521d57c3cc3",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/coreutils",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "curl",
+      "version": "8.21.0",
+      "architecture": "aarch64",
+      "homepage": "https://curl.se/",
+      "files": 7,
+      "files_sha256": "059da27a5e1c287a327e83d4d8e65171645f18e54aa97d09abb9d38d75da2d62",
+      "license_files": [],
+      "license": "MIT",
+      "source_urls": [
+        "https://github.com/curl/curl/releases/download/curl-8_21_0/curl-8.21.0.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "aa1b66a70eace83dc624508745646c08ae561de512ab403adffb93ac87fc72e6",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libcurl",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "dash",
+      "version": "0.5.12-2",
+      "architecture": "aarch64",
+      "homepage": "http://gondor.apana.org.au/~herbert/dash/",
+      "files": 12,
+      "files_sha256": "795c2149e7051e2362836649f46acb9ca1e2499beee3ff0dd88b1d1072dd6729",
+      "license_files": [
+        "share/doc/dash/copyright"
+      ],
+      "license": "BSD 3-Clause",
+      "source_urls": [
+        "https://git.kernel.org/pub/scm/utils/dash/dash.git/snapshot/dash-0.5.12.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "0d632f6b945058d84809cac7805326775bd60cb4a316907d0bd4228ff7107154",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/dash",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "debianutils",
+      "version": "5.23.2-1",
+      "architecture": "aarch64",
+      "homepage": "https://packages.debian.org/debianutils",
+      "files": 16,
+      "files_sha256": "8748993676250203223f2f810e07fead081ed8d03505ed42bb8db348b2ce28a6",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://deb.debian.org/debian/pool/main/d/debianutils/debianutils_5.23.2.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "79e524b7526dba2ec5c409d0ee52ebec135815cf5b2907375d444122e0594b69",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/debianutils",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "dialog",
+      "version": "1.3-20260107-1",
+      "architecture": "aarch64",
+      "homepage": "https://invisible-island.net/dialog/",
+      "files": 10,
+      "files_sha256": "46aef4849d77e8ef20c5499dc9c821529acb75a65ffea94ec8c197186b2bfcac",
+      "license_files": [],
+      "license": "LGPL-2.1",
+      "source_urls": [
+        "https://invisible-island.net/archives/dialog/dialog-1.3-20260107.tgz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "78b3dd18d95e50f0be8f9b9c1e7cffe28c9bf1cdf20d5b3ef17279c4da35c5b5",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/dialog",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "diffutils",
+      "version": "3.12-2",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/diffutils/",
+      "files": 18,
+      "files_sha256": "6194f345986f1c115ca3ef3df585c25c760210ed085340cc0aca7c0a1047cc0e",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/diffutils/diffutils-3.12.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "7c8b7f9fc8609141fdea9cece85249d308624391ff61dedaf528fcb337727dfd",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/diffutils",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "dos2unix",
+      "version": "7.5.6",
+      "architecture": "aarch64",
+      "homepage": "https://waterlander.net/dos2unix/",
+      "files": 26,
+      "files_sha256": "4e40250663a27ffe28c0e4ed2f5bf5011c53297b2e6d46827ab9ec957f80400d",
+      "license_files": [
+        "share/doc/dos2unix-7.5.6/BUGS.txt",
+        "share/doc/dos2unix-7.5.6/COPYING.txt",
+        "share/doc/dos2unix-7.5.6/ChangeLog.txt",
+        "share/doc/dos2unix-7.5.6/INSTALL.txt",
+        "share/doc/dos2unix-7.5.6/NEWS.txt",
+        "share/doc/dos2unix-7.5.6/README.txt",
+        "share/doc/dos2unix-7.5.6/TODO.txt",
+        "share/doc/dos2unix-7.5.6/dos2unix.htm",
+        "share/doc/dos2unix-7.5.6/dos2unix.txt",
+        "share/doc/dos2unix/COPYING.txt"
+      ],
+      "license": "BSD 2-Clause",
+      "source_urls": [
+        "https://waterlander.net/dos2unix/files/dos2unix-7.5.6.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "63650acbd0c7fa8623429bcbf93a888e3351a1cad0f556cf41876f5673dd7d0b",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/dos2unix",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "dpkg",
+      "version": "1.22.6-5",
+      "architecture": "aarch64",
+      "homepage": "https://packages.debian.org/dpkg",
+      "files": 72,
+      "files_sha256": "a0724a47928e99a3ac54e23b5e05a3b52fd349d20db114450a18e061b170e482",
+      "license_files": [
+        "share/doc/dpkg/README.api",
+        "share/doc/dpkg/README.feature-removal-schedule",
+        "share/doc/dpkg/spec/frontend-api.txt",
+        "share/doc/dpkg/spec/protected-field.txt",
+        "share/doc/dpkg/spec/rootless-builds.txt",
+        "share/doc/dpkg/spec/triggers.txt"
+      ],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "git+https://salsa.debian.org/dpkg-team/dpkg.git"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": null,
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/dpkg",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "ed",
+      "version": "1.22.5",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/ed/",
+      "files": 14,
+      "files_sha256": "706e7f992357ac4cd3b76a45c632c20d24b8e788a7dfda59266e46aee31a7596",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/ed/ed-1.22.5.tar.lz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "56e107ddc2f29dad6690376c15bf9751509e1ee3b8241710e44edbe5c3a158cc",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/ed",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "findutils",
+      "version": "4.10.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/findutils/",
+      "files": 17,
+      "files_sha256": "a3a368b0963f36fd3341c5b93e35a59053b86d855b445a2b30fb9b925ad8ef2c",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/findutils/findutils-4.10.0.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "1387e0b67ff247d2abde998f90dfbf70c1491391a59ddfecb8ae698789f0a4f5",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/findutils",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "gawk",
+      "version": "5.3.2",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/gawk/",
+      "files": 90,
+      "files_sha256": "c4e186464a3898fa8de65a76ea7e4d1d0ffcdc37e857dff4f475343032a75964",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/gawk/gawk-5.3.2.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "f8c3486509de705192138b00ef2c00bbbdd0e84c30d5c07d23fc73a9dc4cc9cc",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/gawk",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "gpgv",
+      "version": "2.5.17",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnupg.org/",
+      "files": 7,
+      "files_sha256": "819693c7c4c9a71315bf53d9b0c9e70dc4f3bf36bfe7341e5ffdee7b1b938a53",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://www.gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.17.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "2c1fbe20e2958fd8fb53cf37d7c38e84a900edc0d561a1c4af4bc3a10888685d",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/gnupg",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "grep",
+      "version": "3.12-3",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/grep/",
+      "files": 14,
+      "files_sha256": "ade34d2a0442c61cf9ce6e3a70bb521bc3be4d87915f822ac65723e7b16a5278",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/grep/grep-3.12.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "2649b27c0e90e632eadcd757be06c6e9a4f48d941de51e7c0f83ff76408a07b9",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/grep",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "gzip",
+      "version": "1.14-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/gzip/",
+      "files": 33,
+      "files_sha256": "dd472516033057fc61e217d4d56498ad1e7ae7a43c504956ffdf077c7fa06dc6",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/gzip/gzip-1.14.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "01a7b881bd220bfdf615f97b8718f80bdfd3f6add385b993dcf6efd14e8c0ac6",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/gzip",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "inetutils",
+      "version": "2.7",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/inetutils/",
+      "files": 32,
+      "files_sha256": "06e60d955e418b6d28afb0824ec901270749015460f23d388eb44a8ace1f3d20",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/inetutils/inetutils-2.7.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "a156be1cde3c5c0ffefc262180d9369a60484087907aa554c62787d2f40ec086",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/inetutils",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "less",
+      "version": "704",
+      "architecture": "aarch64",
+      "homepage": "https://www.greenwoodsoftware.com/less/",
+      "files": 17,
+      "files_sha256": "63294119efd303a81d14860a3c432e736a21acf998a8d0feb2cf70a15b76966d",
+      "license_files": [
+        "share/doc/less/COPYING",
+        "share/doc/less/LICENSE"
+      ],
+      "license": "GPL-3.0, custom",
+      "source_urls": [
+        "https://www.greenwoodsoftware.com/less/less-704.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "20a0b0a2bb2525fa53c7eee9beb854b4c9cf172eabb209af7020743547bfe9fb",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/less",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libacl",
+      "version": "2.3.2",
+      "architecture": "aarch64",
+      "homepage": "http://savannah.nongnu.org/projects/acl",
+      "files": 72,
+      "files_sha256": "8cceb5f42a2c7a248f91049464ce3a9f162e121f4cc3cf71a63e6bf68511609e",
+      "license_files": [
+        "share/doc/acl/CHANGES",
+        "share/doc/acl/COPYING",
+        "share/doc/acl/COPYING.LGPL",
+        "share/doc/acl/extensions.txt",
+        "share/doc/acl/libacl.txt"
+      ],
+      "license": "LGPL-2.1, GPL-2.0",
+      "source_urls": [
+        "https://download.savannah.gnu.org/releases/acl/acl-2.3.2.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "5f2bdbad629707aa7d85c623f994aa8a1d2dec55a73de5205bac0bf6058a2f7c",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libacl",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libandroid-glob",
+      "version": "0.6-3",
+      "architecture": "aarch64",
+      "homepage": "https://man7.org/linux/man-pages/man3/glob.3.html",
+      "files": 9,
+      "files_sha256": "c60d139fa6b03ea5eeb16529d21f484d769910ab3675edd7a1479e6c6e00db1a",
+      "license_files": [
+        "share/doc/libandroid-glob/copyright"
+      ],
+      "license": "BSD 3-Clause",
+      "source_urls": [],
+      "source_urls_complete": true,
+      "source_sha256": null,
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libandroid-glob",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libandroid-posix-semaphore",
+      "version": "0.1-4",
+      "architecture": "aarch64",
+      "homepage": "https://man7.org/linux/man-pages/man7/sem_overview.7.html",
+      "files": 7,
+      "files_sha256": "68558ad6988d31e7b8bd63b595dee83529ed0ac3285d4870b9c90c9185b71598",
+      "license_files": [
+        "share/doc/libandroid-posix-semaphore/copyright"
+      ],
+      "license": "MIT",
+      "source_urls": [],
+      "source_urls_complete": true,
+      "source_sha256": null,
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libandroid-posix-semaphore",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libandroid-selinux",
+      "version": "14.0.0.11-1",
+      "architecture": "aarch64",
+      "homepage": "https://selinuxproject.org",
+      "files": 17,
+      "files_sha256": "8cdb260c5e2145ec88be85342dde09133f8c537150f76ed8ba442a4b3d5bb5a3",
+      "license_files": [],
+      "license": "Public Domain",
+      "source_urls": [
+        "https://android.googlesource.com/platform/external/selinux"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "SKIP_CHECKSUM",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libandroid-selinux",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libandroid-support",
+      "version": "29-1",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/termux/libandroid-support",
+      "files": 8,
+      "files_sha256": "c77e5a3b5c4598cc8dee52b672416dc4dafa1ca3f7328538284e5eba7a4a23ba",
+      "license_files": [
+        "share/doc/libandroid-support/LICENSE.txt",
+        "share/doc/libandroid-support/LICENSE.txt.1"
+      ],
+      "license": "Apache-2.0, MIT",
+      "source_urls": [
+        "https://github.com/termux/libandroid-support/archive/refs/tags/v29.tar.gz",
+        "https://github.com/termux/wcwidth/archive/refs/tags/v4.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": [
+        "8f74ce0f9cf70ec29f548696c248cac0ba560a2d8916a0fe1cf9316d5f167a80",
+        "08489e00f797ffb3b71f9c1894c83e5ebe12c90a2ee0e1f9dc7c6eb29a2ff1a8"
+      ],
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libandroid-support",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libassuan",
+      "version": "3.0.2-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnupg.org/related_software/libassuan/",
+      "files": 17,
+      "files_sha256": "704a219cf5899bf185fc4661391f49c6b2bd2f9bb689196d081a957a4eee806c",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-3.0.2.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "d2931cdad266e633510f9970e1a2f346055e351bb19f9b78912475b8074c36f6",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libassuan",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libbz2",
+      "version": "1.0.8-8",
+      "architecture": "aarch64",
+      "homepage": "http://www.bzip.org/",
+      "files": 11,
+      "files_sha256": "73218002fbbc4705b5e0683fbf1264bab46d361034854b9707b9c851ffd31304",
+      "license_files": [
+        "share/doc/libbz2/copyright"
+      ],
+      "license": "BSD",
+      "source_urls": [
+        "https://fossies.org/linux/misc/bzip2-1.0.8.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "47fd74b2ff83effad0ddf62074e6fad1f6b4a77a96e121ab421c20a216371a1f",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libbz2",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libc++",
+      "version": "29",
+      "architecture": "aarch64",
+      "homepage": "https://libcxx.llvm.org/",
+      "files": 7,
+      "files_sha256": "3c596ef80d629ee7b0c9d138d47eb6e69db4958b0ba697e0e287121ae4c7a6fd",
+      "license_files": [],
+      "license": "NCSA",
+      "source_urls": [
+        "https://dl.google.com/android/repository/android-ndk-r29-linux.zip"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "4abbbcdc842f3d4879206e9695d52709603e52dd68d3c1fff04b3b5e7a308ecf",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libc++",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libcap-ng",
+      "version": "2:0.9.3",
+      "architecture": "aarch64",
+      "homepage": "https://people.redhat.com/sgrubb/libcap-ng/",
+      "files": 51,
+      "files_sha256": "a70cdd5b61ee89b7ed7d81e139ef48982425539268a90547210e89fa95a5b7dd",
+      "license_files": [],
+      "license": "LGPL-2.1",
+      "source_urls": [
+        "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v0.9.3.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "fe11ebbb55904763b3532f19069f13ec319042634620180a03bd4653d301563e",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libcap-ng",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libcurl",
+      "version": "8.21.0",
+      "architecture": "aarch64",
+      "homepage": "https://curl.se/",
+      "files": 555,
+      "files_sha256": "24fc3a770f29e55f6ecfffc919451940408a27c2dfb2a0f4399dc03ff96b5482",
+      "license_files": [
+        "share/doc/libcurl/copyright"
+      ],
+      "license": "MIT",
+      "source_urls": [
+        "https://github.com/curl/curl/releases/download/curl-8_21_0/curl-8.21.0.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "aa1b66a70eace83dc624508745646c08ae561de512ab403adffb93ac87fc72e6",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libcurl",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libevent",
+      "version": "2.1.13",
+      "architecture": "aarch64",
+      "homepage": "https://libevent.org/",
+      "files": 57,
+      "files_sha256": "b47251c5ecd2ef72fd4cc1e91fd2f68c5356bbe84c70f5f79992d710c3c78309",
+      "license_files": [
+        "share/doc/libevent/copyright"
+      ],
+      "license": "BSD 3-Clause",
+      "source_urls": [
+        "https://github.com/libevent/libevent/archive/refs/tags/release-2.1.13-stable.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "1a0885e17dc78afbaeddf13cf849f9238bbc24acdc178464a0d1934d7c5ffbd5",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libevent",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libgcrypt",
+      "version": "1.11.2-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/libgcrypt/",
+      "files": 27,
+      "files_sha256": "f79b5bbd0ecde5b888f9883beccb87e7bccdc939b953c2eb378af4a4bbb49b4f",
+      "license_files": [
+        "share/doc/libgcrypt/COPYING",
+        "share/doc/libgcrypt/COPYING.LIB",
+        "share/doc/libgcrypt/LICENSES"
+      ],
+      "license": "GPL-2.0, LGPL-2.1, BSD 3-Clause, MIT, Public Domain",
+      "source_urls": [
+        "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.2.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "6ba59dd192270e8c1d22ddb41a07d95dcdbc1f0fb02d03c4b54b235814330aac",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libgcrypt",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libgmp",
+      "version": "6.3.0-2",
+      "architecture": "aarch64",
+      "homepage": "https://gmplib.org/",
+      "files": 18,
+      "files_sha256": "9c638dc9a829a3b4b1ecee68b90e5c0d13f4817a996e0741a2a2ba4532197dbf",
+      "license_files": [],
+      "license": "LGPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/gmp/gmp-6.3.0.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libgmp",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libgnutls",
+      "version": "3.8.13",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnutls.org/",
+      "files": 35,
+      "files_sha256": "b8f6e719809f20098eb439956a5fbe6f52e69cd8551e8a2b735081171b7b3c80",
+      "license_files": [],
+      "license": "LGPL-2.1, GPL-3.0",
+      "source_urls": [
+        "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.13.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "ffed8ec1bf09c2426d4f14aae377de4753b53e537d685e604e99a8b16ca9c97e",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libgnutls",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libgpg-error",
+      "version": "1.58",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnupg.org/related_software/libgpg-error/",
+      "files": 28,
+      "files_sha256": "b0df190b0384f55fb8d489f7efdd666b8cee7960eb31afda1b5952f02f6cf046",
+      "license_files": [],
+      "license": "LGPL-2.1",
+      "source_urls": [
+        "https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.58.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "f943aea9a830a8bd938e5124b579efaece24a3225ff4c3d27611a80ce1260c27",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libgpg-error",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libiconv",
+      "version": "1.18-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/libiconv/",
+      "files": 28,
+      "files_sha256": "77d628443825c3e8ebae76fbd4b94635d547e7449f6688e88190f6f3d5330356",
+      "license_files": [
+        "share/doc/iconv.1.html",
+        "share/doc/iconv.3.html",
+        "share/doc/iconv_close.3.html",
+        "share/doc/iconv_open.3.html",
+        "share/doc/iconv_open_into.3.html",
+        "share/doc/iconvctl.3.html"
+      ],
+      "license": "LGPL-2.1, GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/libiconv/libiconv-1.18.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "3b08f5f4f9b4eb82f151a7040bfd6fe6c6fb922efe4b1659c66ea933276965e8",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libiconv",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libidn2",
+      "version": "2.3.8-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/libidn/#libidn2",
+      "files": 40,
+      "files_sha256": "6e4ec1c050a56154e9e45665b0fed68f383acc6cb6f21d12f110a41a7ad67e82",
+      "license_files": [],
+      "license": "LGPL-3.0, GPL-2.0, GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/libidn/libidn2-2.3.8.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "f557911bf6171621e1f72ff35f5b1825bb35b52ed45325dcdee931e5d3c0787a",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libidn2",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "liblz4",
+      "version": "1.10.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://lz4.github.io/lz4/",
+      "files": 20,
+      "files_sha256": "ee50a02c961fa530f20491478cd7156956678019737a3382f0762834320590e8",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://github.com/lz4/lz4/archive/refs/tags/v1.10.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/liblz4",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "liblzma",
+      "version": "5.8.3",
+      "architecture": "aarch64",
+      "homepage": "https://tukaani.org/xz/",
+      "files": 51,
+      "files_sha256": "7a03bcd4a56810d38db0d1b8e62fcf0fcde903bc760da8f17dcd3f32c3c5e02e",
+      "license_files": [
+        "share/doc/liblzma/COPYING",
+        "share/doc/liblzma/COPYING.GPLv2",
+        "share/doc/liblzma/COPYING.GPLv3",
+        "share/doc/liblzma/COPYING.LGPLv2.1",
+        "share/doc/xz/AUTHORS",
+        "share/doc/xz/COPYING",
+        "share/doc/xz/COPYING.0BSD",
+        "share/doc/xz/COPYING.GPLv2",
+        "share/doc/xz/NEWS",
+        "share/doc/xz/README",
+        "share/doc/xz/THANKS",
+        "share/doc/xz/examples/00_README.txt",
+        "share/doc/xz/examples/01_compress_easy.c",
+        "share/doc/xz/examples/02_decompress.c",
+        "share/doc/xz/examples/03_compress_custom.c",
+        "share/doc/xz/examples/04_compress_easy_mt.c",
+        "share/doc/xz/examples/11_file_info.c",
+        "share/doc/xz/examples/Makefile",
+        "share/doc/xz/faq.txt",
+        "share/doc/xz/history.txt",
+        "share/doc/xz/lzma-file-format.txt",
+        "share/doc/xz/xz-file-format.txt"
+      ],
+      "license": "LGPL-2.1, GPL-2.0, GPL-3.0",
+      "source_urls": [
+        "https://github.com/tukaani-project/xz/releases/download/v5.8.3/xz-5.8.3.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "fff1ffcf2b0da84d308a14de513a1aa23d4e9aa3464d17e64b9714bfdd0bbfb6",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/liblzma",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libmd",
+      "version": "1.1.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.hadrons.org/software/libmd/",
+      "files": 101,
+      "files_sha256": "8237d5efa66e7838bb61f8a9f26c665feea420b84a4a01ecc02fdf3f06dfea9a",
+      "license_files": [
+        "share/doc/libmd/COPYING"
+      ],
+      "license": "custom",
+      "source_urls": [
+        "https://archive.hadrons.org/software/libmd/libmd-1.1.0.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "1bd6aa42275313af3141c7cf2e5b964e8b1fd488025caf2f971f43b00776b332",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libmd",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libmpfr",
+      "version": "4.2.1-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.mpfr.org/",
+      "files": 30,
+      "files_sha256": "1b197ef5b150c2ce3a607d19c8d99cb07d7cbc007be0c3354f2ae3d30cad8253",
+      "license_files": [
+        "share/doc/mpfr/AUTHORS",
+        "share/doc/mpfr/BUGS",
+        "share/doc/mpfr/COPYING",
+        "share/doc/mpfr/COPYING.LESSER",
+        "share/doc/mpfr/FAQ.html",
+        "share/doc/mpfr/NEWS",
+        "share/doc/mpfr/TODO",
+        "share/doc/mpfr/examples/ReadMe",
+        "share/doc/mpfr/examples/can_round.c",
+        "share/doc/mpfr/examples/divworst.c",
+        "share/doc/mpfr/examples/rndo-add.c",
+        "share/doc/mpfr/examples/sample.c",
+        "share/doc/mpfr/examples/threads.c",
+        "share/doc/mpfr/examples/version.c"
+      ],
+      "license": "LGPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/mpfr/mpfr-4.2.1.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "277807353a6726978996945af13e52829e3abd7a9a5b7fb2793894e18f1fcbb2",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libmpfr",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libnettle",
+      "version": "4.0+really3.10.2",
+      "architecture": "aarch64",
+      "homepage": "https://www.lysator.liu.se/~nisse/nettle/",
+      "files": 93,
+      "files_sha256": "e2ac2b1c7997a06d08ff9702e075be8a8b3c5a0bf53067c45cf0d3c381df8ea6",
+      "license_files": [],
+      "license": "GPL-2.0, LGPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/nettle/nettle-3.10.2.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "fe9ff51cb1f2abb5e65a6b8c10a92da0ab5ab6eaf26e7fc2b675c45f1fb519b5",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libnettle",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libnghttp2",
+      "version": "1.69.0",
+      "architecture": "aarch64",
+      "homepage": "https://nghttp2.org/",
+      "files": 15,
+      "files_sha256": "941b2c2a35dd25524aba6892f8d489cebce366e0c0079bf7e7bdc0f16d8a35f1",
+      "license_files": [
+        "share/doc/libnghttp2/copyright",
+        "share/doc/nghttp2/README.rst"
+      ],
+      "license": "MIT",
+      "source_urls": [
+        "https://github.com/nghttp2/nghttp2/releases/download/v1.69.0/nghttp2-1.69.0.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "1fb324b6ec2c56f6bde0658f4139ffd8209fa9e77ce98fd7a5f63af8d0e508ad",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libnghttp2",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libnghttp3",
+      "version": "1.17.0",
+      "architecture": "aarch64",
+      "homepage": "https://nghttp2.org/nghttp3/",
+      "files": 15,
+      "files_sha256": "ffe9e371836fe4cb2eb044e20b74ca163ed0f5befcefc79878615cdc80c5fb7a",
+      "license_files": [
+        "share/doc/libnghttp3/copyright",
+        "share/doc/nghttp3/README.rst"
+      ],
+      "license": "MIT",
+      "source_urls": [
+        "https://github.com/ngtcp2/nghttp3/releases/download/v1.17.0/nghttp3-1.17.0.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "e8b798272b9282045cb83577dcf7bd7fcd22bb3a43aec0eb1a24f675b4cef0b8",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libnghttp3",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libngtcp2",
+      "version": "1.24.0",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/ngtcp2/ngtcp2",
+      "files": 25,
+      "files_sha256": "da80161ab5e669b430857c84a05a34a146b2eaa41c8114b5b1e0328ecab54dc5",
+      "license_files": [
+        "share/doc/libngtcp2/copyright",
+        "share/doc/ngtcp2/README.rst"
+      ],
+      "license": "MIT",
+      "source_urls": [
+        "https://github.com/ngtcp2/ngtcp2/releases/download/v1.24.0/ngtcp2-1.24.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "be7bf725d0108cf65a43e7f439ecb7ce791fea0bbe9b51dfaa1f272903b5ef8b",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libngtcp2",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libnpth",
+      "version": "1.6-3",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnupg.org/related_software/npth/",
+      "files": 13,
+      "files_sha256": "17d6077c5ab11bc97f5862dd35fd7c79d640f6fc038b49ef4a9cf4155783ef44",
+      "license_files": [],
+      "license": "LGPL-2.0",
+      "source_urls": [
+        "https://www.gnupg.org/ftp/gcrypt/npth/npth-1.6.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "1393abd9adcf0762d34798dc34fdcf4d0d22a8410721e76f1e3afcd1daa4e2d1",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libnpth",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libsmartcols",
+      "version": "2.42.1-4",
+      "architecture": "aarch64",
+      "homepage": "https://en.wikipedia.org/wiki/Util-linux",
+      "files": 8,
+      "files_sha256": "86d42fc3021339ba0ac832d66c52ca767ebe518845dd2a73dc8100012ec2cefd",
+      "license_files": [],
+      "license": "GPL-3.0-or-later, GPL-2.0-or-later, LGPL-2.1-or-later, BSD 3-Clause, BSD, ISC",
+      "source_urls": [
+        "https://www.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.1.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "82e9158eb12a9b0b569d84e1687fed9dd18fe89ccd8ef5ac3427218a7c0d7f7f",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/util-linux",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libssh2",
+      "version": "1.11.1-2",
+      "architecture": "aarch64",
+      "homepage": "https://www.libssh2.org",
+      "files": 201,
+      "files_sha256": "bf557dcc909910c20832738474afd69a9f1e48db6ebfd8b71cc8d7fbee30b843",
+      "license_files": [
+        "share/doc/libssh2/copyright"
+      ],
+      "license": "BSD 3-Clause",
+      "source_urls": [
+        "https://www.libssh2.org/download/libssh2-1.11.1.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "d9ec76cbe34db98eec3539fe2c899d26b0c837cb3eb466a56b0f109cabf658f7",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libssh2",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libtirpc",
+      "version": "1.3.7-1",
+      "architecture": "aarch64",
+      "homepage": "http://git.linux-nfs.org/?p=steved/libtirpc.git",
+      "files": 70,
+      "files_sha256": "ed649777ac01d70cf512b7b49a08fd13c11facbf435a9da7b02ccd4d86cf698d",
+      "license_files": [
+        "share/doc/libtirpc/copyright"
+      ],
+      "license": "BSD",
+      "source_urls": [
+        "https://downloads.sourceforge.net/sourceforge/libtirpc/libtirpc-1.3.7.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "b47d3ac19d3549e54a05d0019a6c400674da716123858cfdb6d3bdd70a66c702",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libtirpc",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libunbound",
+      "version": "1.25.1-1",
+      "architecture": "aarch64",
+      "homepage": "https://unbound.net/",
+      "files": 47,
+      "files_sha256": "77af831d3220a43983f119959e9b416baf6306af112f6ef0f331ec77eb00566e",
+      "license_files": [
+        "share/doc/libunbound/copyright"
+      ],
+      "license": "BSD 3-Clause",
+      "source_urls": [
+        "https://nlnetlabs.nl/downloads/unbound/unbound-1.25.1.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "0fe8b6277b0959cfd17562debac0aa5f71e0b02dc4ffa9c60271c583edab586f",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libunbound",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "libunistring",
+      "version": "1.3-1",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/libunistring/",
+      "files": 58,
+      "files_sha256": "60e7b6d7d0057741bd1e7a0acceb366169dc1696c1e6daae8ffe9097b68151c9",
+      "license_files": [
+        "share/doc/libunistring/libunistring_1.html",
+        "share/doc/libunistring/libunistring_10.html",
+        "share/doc/libunistring/libunistring_11.html",
+        "share/doc/libunistring/libunistring_12.html",
+        "share/doc/libunistring/libunistring_13.html",
+        "share/doc/libunistring/libunistring_14.html",
+        "share/doc/libunistring/libunistring_15.html",
+        "share/doc/libunistring/libunistring_16.html",
+        "share/doc/libunistring/libunistring_17.html",
+        "share/doc/libunistring/libunistring_18.html",
+        "share/doc/libunistring/libunistring_19.html",
+        "share/doc/libunistring/libunistring_2.html",
+        "share/doc/libunistring/libunistring_20.html",
+        "share/doc/libunistring/libunistring_21.html",
+        "share/doc/libunistring/libunistring_22.html",
+        "share/doc/libunistring/libunistring_23.html",
+        "share/doc/libunistring/libunistring_3.html",
+        "share/doc/libunistring/libunistring_4.html",
+        "share/doc/libunistring/libunistring_5.html",
+        "share/doc/libunistring/libunistring_6.html",
+        "share/doc/libunistring/libunistring_7.html",
+        "share/doc/libunistring/libunistring_8.html",
+        "share/doc/libunistring/libunistring_9.html",
+        "share/doc/libunistring/libunistring_abt.html",
+        "share/doc/libunistring/libunistring_fot.html",
+        "share/doc/libunistring/libunistring_toc.html"
+      ],
+      "license": "LGPL-3.0, GPL-2.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/libunistring/libunistring-1.3.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "f245786c831d25150f3dfb4317cda1acc5e3f79a5da4ad073ddca58886569527",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/libunistring",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "lsof",
+      "version": "4.99.7",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/lsof-org/lsof",
+      "files": 15,
+      "files_sha256": "c9c315a451b93c61271e50210db1a6b7ae97356b5a6be8993a34d0d76a26e5b7",
+      "license_files": [
+        "share/doc/lsof/COPYING"
+      ],
+      "license": "custom",
+      "source_urls": [
+        "https://github.com/lsof-org/lsof/archive/refs/tags/4.99.7/lsof-4.99.7.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "bac1b0acbc50aede42fc97dffaa0b0475e97973e36a6351de5f349c6155afc68",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/lsof",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "nano",
+      "version": "9.1",
+      "architecture": "aarch64",
+      "homepage": "https://www.nano-editor.org/",
+      "files": 67,
+      "files_sha256": "f4faba152b7031b6c1daaaca53d1b790abad2ce87e63edb822db0bebc34945cc",
+      "license_files": [
+        "share/doc/nano/faq.html",
+        "share/doc/nano/nano.1.html",
+        "share/doc/nano/nano.html",
+        "share/doc/nano/nanorc.5.html",
+        "share/doc/nano/rnano.1.html"
+      ],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://nano-editor.org/dist/latest/nano-9.1.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "5f47764274cb7532349ce0aa20ec10f1e8e851a6e9fa3eb66812c43d196db042",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/nano",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "ncurses",
+      "version": "6.6.20260307+really6.5.20250830",
+      "architecture": "aarch64",
+      "homepage": "https://invisible-island.net/ncurses/",
+      "files": 1032,
+      "files_sha256": "38e5b2574949a162f31b723f1538b41b5233970b87dd60010c2092c6369e6f4c",
+      "license_files": [
+        "share/doc/ncurses/copyright"
+      ],
+      "license": "MIT",
+      "source_urls": [
+        "https://github.com/ThomasDickey/ncurses-snapshots/archive/5f58399b2de47ed14bdfe3a0cb149293b27893d5.tar.gz",
+        "https://dist.schmorp.de/rxvt-unicode/Attic/rxvt-unicode-9.31.tar.bz2",
+        "$(. ",
+        "$TERMUX_SCRIPTDIR/x11-packages/kitty/build.sh",
+        "; echo ",
+        "https://github.com/ThomasDickey/ncurses-snapshots/archive/5f58399b2de47ed14bdfe3a0cb149293b27893d5.tar.gz"
+      ],
+      "source_urls_complete": false,
+      "source_sha256": [
+        "28cd102efe6a2610e830cc79cf270da6ff0427b2022900a9a36d2761522f9576",
+        "aaa13fcbc149fe0f3f391f933279580f74a96fd312d6ed06b8ff03c2d46672e8",
+        "$(. ",
+        "$TERMUX_SCRIPTDIR/x11-packages/kitty/build.sh",
+        "; echo ",
+        "$TERMUX_PKG_SHA256"
+      ],
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/ncurses",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "net-tools",
+      "version": "2.10.0-1",
+      "architecture": "aarch64",
+      "homepage": "http://net-tools.sourceforge.net/",
+      "files": 36,
+      "files_sha256": "7a5263da037be22abaea74391d885dc686d9b80849d52245a23206f8162674e1",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://sourceforge.net/projects/net-tools/files/net-tools-2.10.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "b262435a5241e89bfa51c3cabd5133753952f7a7b7b93f32e08cb9d96f580d69",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/net-tools",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "openssl",
+      "version": "1:3.6.3",
+      "architecture": "aarch64",
+      "homepage": "https://www.openssl.org/",
+      "files": 170,
+      "files_sha256": "fc90df424176144f6de546e2427d82de7207a3dccd0a07412705919e81d45f1c",
+      "license_files": [],
+      "license": "Apache-2.0",
+      "source_urls": [
+        "https://github.com/openssl/openssl/releases/download/openssl-3.6.3/openssl-3.6.3.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "243a86649cf6f23eeb6a2ff2456e09e5d77dd9018a54d3d96b0c6bdd6ba6c7f1",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/openssl",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "patch",
+      "version": "2.8-1",
+      "architecture": "aarch64",
+      "homepage": "https://savannah.gnu.org/projects/patch/",
+      "files": 10,
+      "files_sha256": "5c506117663bb118143db2f26ae9b2dd962ff1e68e1cc2248bfee25ca17cb8fc",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/patch/patch-2.8.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "f87cee69eec2b4fcbf60a396b030ad6aa3415f192aa5f7ee84cad5e11f7f5ae3",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/patch",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "pcre2",
+      "version": "10.47",
+      "architecture": "aarch64",
+      "homepage": "https://pcre2project.github.io/pcre2/",
+      "files": 236,
+      "files_sha256": "bdb7c63c4e5910b1ded6e644a76b35ebf90e7701380c036e4e6ebf88212a21ae",
+      "license_files": [
+        "share/doc/pcre2/AUTHORS.md",
+        "share/doc/pcre2/COPYING",
+        "share/doc/pcre2/ChangeLog",
+        "share/doc/pcre2/LICENCE.md",
+        "share/doc/pcre2/NEWS",
+        "share/doc/pcre2/README",
+        "share/doc/pcre2/SECURITY.md",
+        "share/doc/pcre2/copyright",
+        "share/doc/pcre2/html/NON-AUTOTOOLS-BUILD.txt",
+        "share/doc/pcre2/html/README.txt",
+        "share/doc/pcre2/html/index.html",
+        "share/doc/pcre2/html/pcre2-config.html",
+        "share/doc/pcre2/html/pcre2.html",
+        "share/doc/pcre2/html/pcre2_callout_enumerate.html",
+        "share/doc/pcre2/html/pcre2_code_copy.html",
+        "share/doc/pcre2/html/pcre2_code_copy_with_tables.html",
+        "share/doc/pcre2/html/pcre2_code_free.html",
+        "share/doc/pcre2/html/pcre2_compile.html",
+        "share/doc/pcre2/html/pcre2_compile_context_copy.html",
+        "share/doc/pcre2/html/pcre2_compile_context_create.html",
+        "share/doc/pcre2/html/pcre2_compile_context_free.html",
+        "share/doc/pcre2/html/pcre2_config.html",
+        "share/doc/pcre2/html/pcre2_convert_context_copy.html",
+        "share/doc/pcre2/html/pcre2_convert_context_create.html",
+        "share/doc/pcre2/html/pcre2_convert_context_free.html",
+        "share/doc/pcre2/html/pcre2_converted_pattern_free.html",
+        "share/doc/pcre2/html/pcre2_dfa_match.html",
+        "share/doc/pcre2/html/pcre2_general_context_copy.html",
+        "share/doc/pcre2/html/pcre2_general_context_create.html",
+        "share/doc/pcre2/html/pcre2_general_context_free.html",
+        "share/doc/pcre2/html/pcre2_get_error_message.html",
+        "share/doc/pcre2/html/pcre2_get_mark.html",
+        "share/doc/pcre2/html/pcre2_get_match_data_heapframes_size.html",
+        "share/doc/pcre2/html/pcre2_get_match_data_size.html",
+        "share/doc/pcre2/html/pcre2_get_ovector_count.html",
+        "share/doc/pcre2/html/pcre2_get_ovector_pointer.html",
+        "share/doc/pcre2/html/pcre2_get_startchar.html",
+        "share/doc/pcre2/html/pcre2_jit_compile.html",
+        "share/doc/pcre2/html/pcre2_jit_free_unused_memory.html",
+        "share/doc/pcre2/html/pcre2_jit_match.html",
+        "share/doc/pcre2/html/pcre2_jit_stack_assign.html",
+        "share/doc/pcre2/html/pcre2_jit_stack_create.html",
+        "share/doc/pcre2/html/pcre2_jit_stack_free.html",
+        "share/doc/pcre2/html/pcre2_maketables.html",
+        "share/doc/pcre2/html/pcre2_maketables_free.html",
+        "share/doc/pcre2/html/pcre2_match.html",
+        "share/doc/pcre2/html/pcre2_match_context_copy.html",
+        "share/doc/pcre2/html/pcre2_match_context_create.html",
+        "share/doc/pcre2/html/pcre2_match_context_free.html",
+        "share/doc/pcre2/html/pcre2_match_data_create.html",
+        "share/doc/pcre2/html/pcre2_match_data_create_from_pattern.html",
+        "share/doc/pcre2/html/pcre2_match_data_free.html",
+        "share/doc/pcre2/html/pcre2_next_match.html",
+        "share/doc/pcre2/html/pcre2_pattern_convert.html",
+        "share/doc/pcre2/html/pcre2_pattern_info.html",
+        "share/doc/pcre2/html/pcre2_serialize_decode.html",
+        "share/doc/pcre2/html/pcre2_serialize_encode.html",
+        "share/doc/pcre2/html/pcre2_serialize_free.html",
+        "share/doc/pcre2/html/pcre2_serialize_get_number_of_codes.html",
+        "share/doc/pcre2/html/pcre2_set_bsr.html",
+        "share/doc/pcre2/html/pcre2_set_callout.html",
+        "share/doc/pcre2/html/pcre2_set_character_tables.html",
+        "share/doc/pcre2/html/pcre2_set_compile_extra_options.html",
+        "share/doc/pcre2/html/pcre2_set_compile_recursion_guard.html",
+        "share/doc/pcre2/html/pcre2_set_depth_limit.html",
+        "share/doc/pcre2/html/pcre2_set_glob_escape.html",
+        "share/doc/pcre2/html/pcre2_set_glob_separator.html",
+        "share/doc/pcre2/html/pcre2_set_heap_limit.html",
+        "share/doc/pcre2/html/pcre2_set_match_limit.html",
+        "share/doc/pcre2/html/pcre2_set_max_pattern_compiled_length.html",
+        "share/doc/pcre2/html/pcre2_set_max_pattern_length.html",
+        "share/doc/pcre2/html/pcre2_set_max_varlookbehind.html",
+        "share/doc/pcre2/html/pcre2_set_newline.html",
+        "share/doc/pcre2/html/pcre2_set_offset_limit.html",
+        "share/doc/pcre2/html/pcre2_set_optimize.html",
+        "share/doc/pcre2/html/pcre2_set_parens_nest_limit.html",
+        "share/doc/pcre2/html/pcre2_set_recursion_limit.html",
+        "share/doc/pcre2/html/pcre2_set_recursion_memory_management.html",
+        "share/doc/pcre2/html/pcre2_set_substitute_callout.html",
+        "share/doc/pcre2/html/pcre2_set_substitute_case_callout.html",
+        "share/doc/pcre2/html/pcre2_substitute.html",
+        "share/doc/pcre2/html/pcre2_substring_copy_byname.html",
+        "share/doc/pcre2/html/pcre2_substring_copy_bynumber.html",
+        "share/doc/pcre2/html/pcre2_substring_free.html",
+        "share/doc/pcre2/html/pcre2_substring_get_byname.html",
+        "share/doc/pcre2/html/pcre2_substring_get_bynumber.html",
+        "share/doc/pcre2/html/pcre2_substring_length_byname.html",
+        "share/doc/pcre2/html/pcre2_substring_length_bynumber.html",
+        "share/doc/pcre2/html/pcre2_substring_list_free.html",
+        "share/doc/pcre2/html/pcre2_substring_list_get.html",
+        "share/doc/pcre2/html/pcre2_substring_nametable_scan.html",
+        "share/doc/pcre2/html/pcre2_substring_number_from_name.html",
+        "share/doc/pcre2/html/pcre2api.html",
+        "share/doc/pcre2/html/pcre2build.html",
+        "share/doc/pcre2/html/pcre2callout.html",
+        "share/doc/pcre2/html/pcre2compat.html",
+        "share/doc/pcre2/html/pcre2convert.html",
+        "share/doc/pcre2/html/pcre2demo.html",
+        "share/doc/pcre2/html/pcre2grep.html",
+        "share/doc/pcre2/html/pcre2jit.html",
+        "share/doc/pcre2/html/pcre2limits.html",
+        "share/doc/pcre2/html/pcre2matching.html",
+        "share/doc/pcre2/html/pcre2partial.html",
+        "share/doc/pcre2/html/pcre2pattern.html",
+        "share/doc/pcre2/html/pcre2perform.html",
+        "share/doc/pcre2/html/pcre2posix.html",
+        "share/doc/pcre2/html/pcre2sample.html",
+        "share/doc/pcre2/html/pcre2serialize.html",
+        "share/doc/pcre2/html/pcre2syntax.html",
+        "share/doc/pcre2/html/pcre2test.html",
+        "share/doc/pcre2/html/pcre2unicode.html",
+        "share/doc/pcre2/pcre2-config.txt",
+        "share/doc/pcre2/pcre2.txt",
+        "share/doc/pcre2/pcre2grep.txt",
+        "share/doc/pcre2/pcre2test.txt"
+      ],
+      "license": "BSD 3-Clause",
+      "source_urls": [
+        "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.47/pcre2-10.47.tar.bz2"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "47fe8c99461250d42f89e6e8fdaeba9da057855d06eb7fc08d9ca03fd08d7bc7",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/pcre2",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "procps",
+      "version": "3.3.17-6",
+      "architecture": "aarch64",
+      "homepage": "https://gitlab.com/procps-ng/procps",
+      "files": 64,
+      "files_sha256": "c66be75d3b05ffab038e31ade073fbe5e2fa2c51aabc26ddfa8686e4c2b05541",
+      "license_files": [
+        "share/doc/procps-ng/FAQ",
+        "share/doc/procps-ng/bugs.md"
+      ],
+      "license": "LGPL-2.0",
+      "source_urls": [
+        "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-3.3.17.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "4518b3e7aafd34ec07d0063d250fd474999b20b200218c3ae56f5d2113f141b4",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/procps",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "psmisc",
+      "version": "23.7-1",
+      "architecture": "aarch64",
+      "homepage": "https://gitlab.com/psmisc/psmisc",
+      "files": 20,
+      "files_sha256": "5c66b8221f6e2d4821028aa7e5dce403aacf36a9cbe7b09306c7355059641bd7",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://fossies.org/linux/misc/psmisc-23.7.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "58c55d9c1402474065adae669511c191de374b0871eec781239ab400b907c327",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/psmisc",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "readline",
+      "version": "8.3.3",
+      "architecture": "aarch64",
+      "homepage": "https://tiswww.case.edu/php/chet/readline/rltop.html",
+      "files": 61,
+      "files_sha256": "7f3bee164d2267318668ed80fdd759454482a7b5da0353864e2c114deda8c51d",
+      "license_files": [
+        "share/doc/readline/CHANGES",
+        "share/doc/readline/INSTALL",
+        "share/doc/readline/README",
+        "share/doc/readline/history.html",
+        "share/doc/readline/readline.html",
+        "share/doc/readline/rluserman.html"
+      ],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/readline/readline-8.3.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f627976f9061cc",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/readline",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "resolv-conf",
+      "version": "1.3",
+      "architecture": "aarch64",
+      "homepage": "https://man7.org/linux/man-pages/man5/resolv.conf.5.html",
+      "files": 8,
+      "files_sha256": "d7c0dba29154f65866007435b1bfa624fe2805668bd6f0d368152ccea09eb194",
+      "license_files": [],
+      "license": "Public Domain",
+      "source_urls": [],
+      "source_urls_complete": true,
+      "source_sha256": null,
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/resolv-conf",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "sed",
+      "version": "4.9-2",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/sed/",
+      "files": 12,
+      "files_sha256": "4f5ffde099fc2938ce06a61ca7704fe2be0519400865e9d9fe0fb6a546e532bc",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/sed/sed-4.9.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "6e226b732e1cd739464ad6862bd1a1aba42d7982922da7a53519631d24975181",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/sed",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "tar",
+      "version": "1.35-2",
+      "architecture": "aarch64",
+      "homepage": "https://www.gnu.org/software/tar/",
+      "files": 19,
+      "files_sha256": "759f7abba04b7fa547eec1c7cb8f9874d567363c8ee5f07145f9a5cd587b00c4",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://mirrors.kernel.org/gnu/tar/tar-1.35.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "4d62ff37342ec7aed748535323930c7cf94acf71c3591882b26a7ea50f3edc16",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/tar",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "termux-am",
+      "version": "0.8.0-2",
+      "architecture": "all",
+      "homepage": "https://github.com/termux/TermuxAm",
+      "files": 10,
+      "files_sha256": "58b162e5d11b09cd9bb85b14d94658fc9ee0509b542397fdfd28b012ad386db3",
+      "license_files": [],
+      "license": "Apache-2.0",
+      "source_urls": [
+        "https://github.com/termux/TermuxAm/archive/refs/tags/v0.8.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "7d4cfa2bfff93d5fc89fc89e537d2c072e08918276b140b7ed48ea45ebfbe8f3",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/termux-am",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "termux-am-socket",
+      "version": "1.5.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/termux/termux-am-socket",
+      "files": 8,
+      "files_sha256": "37daf92970963fd93359c758418e9a1db4cda7076dc66bd674fb6955d2c29eba",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://github.com/termux/termux-am-socket/archive/refs/tags/1.5.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "5175023c7fd675492451a72d06b75c772f257685b69fe117227bae5a5e6f5494",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/termux-am-socket",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "termux-core",
+      "version": "0.4.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/termux/termux-core-package",
+      "files": 91,
+      "files_sha256": "982d85860e17f5147c10d1a18d18f13d41c451d66ebd1dc86c36b40f4c666877",
+      "license_files": [
+        "share/doc/termux-core/copyright",
+        "share/doc/termux-core/licenses/termux__termux-core-package__MIT.md"
+      ],
+      "license": "MIT",
+      "source_urls": [
+        "https://github.com/termux/termux-core-package/archive/refs/tags/v0.4.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "af6299f341292ca98d1748a06e342fe29fbc9eb485a7c1ba5c9f91ba72b4f44a",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/termux-core",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "termux-exec",
+      "version": "1:2.5.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/termux/termux-exec-package",
+      "files": 76,
+      "files_sha256": "d45050349545a8bc2f4faf486a867a497cbf8ae5ee10c9ba001d1d9cfcb3cd57",
+      "license_files": [
+        "share/doc/termux-exec/copyright",
+        "share/doc/termux-exec/licenses/termux__termux-exec-package__Apache-2.0.md",
+        "share/doc/termux-exec/licenses/termux__termux-exec-package__MIT.md"
+      ],
+      "license": "Apache-2.0",
+      "source_urls": [
+        "https://github.com/termux/termux-exec-package/archive/refs/tags/v2.5.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "5c5eeb1565ad4379ce227ee3017f9fe88611c03ca91f00b8a3fadcf6f7396f51",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/termux-exec",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "termux-keyring",
+      "version": "3.13",
+      "architecture": "all",
+      "homepage": "https://github.com/termux",
+      "files": 38,
+      "files_sha256": "514ff95accc5b8fa7a05c63379aa36f6a91b26da2a893a5b7fa2766bd9037e66",
+      "license_files": [],
+      "license": "Apache-2.0",
+      "source_urls": [],
+      "source_urls_complete": true,
+      "source_sha256": null,
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/termux-keyring",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "termux-licenses",
+      "version": "2.1",
+      "architecture": "all",
+      "homepage": "https://termux.dev",
+      "files": 41,
+      "files_sha256": "b7b36236547f51b7771efa092ea8575f07d36f137079792db5d601be6510a5be",
+      "license_files": [
+        "share/LICENSES/AGPL-V3.txt",
+        "share/LICENSES/Apache-2.0.txt",
+        "share/LICENSES/Artistic-License-2.0.txt",
+        "share/LICENSES/BSL-1.0.txt",
+        "share/LICENSES/CC0-1.0.txt",
+        "share/LICENSES/CeCILL-2.1.txt",
+        "share/LICENSES/EPL-1.0.txt",
+        "share/LICENSES/EPL-2.0.txt",
+        "share/LICENSES/GPL-2.0-only.txt",
+        "share/LICENSES/GPL-2.0-or-later.txt",
+        "share/LICENSES/GPL-2.0.txt",
+        "share/LICENSES/GPL-3.0-only.txt",
+        "share/LICENSES/GPL-3.0-or-later.txt",
+        "share/LICENSES/GPL-3.0.txt",
+        "share/LICENSES/ISC.txt",
+        "share/LICENSES/ImageMagick.txt",
+        "share/LICENSES/LGPL-2.0-only.txt",
+        "share/LICENSES/LGPL-2.0-or-later.txt",
+        "share/LICENSES/LGPL-2.0.txt",
+        "share/LICENSES/LGPL-2.1-only.txt",
+        "share/LICENSES/LGPL-2.1-or-later.txt",
+        "share/LICENSES/LGPL-2.1.txt",
+        "share/LICENSES/LGPL-3.0-only.txt",
+        "share/LICENSES/LGPL-3.0-or-later.txt",
+        "share/LICENSES/LGPL-3.0.txt",
+        "share/LICENSES/MPL-2.0.txt",
+        "share/LICENSES/NCSA.txt",
+        "share/LICENSES/Nethack.txt",
+        "share/LICENSES/OpenLDAP.txt",
+        "share/LICENSES/PHP-3.0.txt",
+        "share/LICENSES/Public Domain.txt",
+        "share/LICENSES/Unlicense.txt",
+        "share/LICENSES/VIM License.txt",
+        "share/LICENSES/WTFPL.txt",
+        "share/LICENSES/wxWindows.txt"
+      ],
+      "license": "GPL-3.0",
+      "source_urls": [],
+      "source_urls_complete": true,
+      "source_sha256": null,
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/termux-licenses",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "termux-tools",
+      "version": "1.46.0+really1.45.0-1",
+      "architecture": "aarch64",
+      "homepage": "https://termux.dev/",
+      "files": 126,
+      "files_sha256": "c317890381244fdf74f739d2bdcb48679dafe703ce215a59b72a92256ec715be",
+      "license_files": [],
+      "license": "GPL-3.0",
+      "source_urls": [
+        "https://github.com/termux/termux-tools/archive/refs/tags/v1.45.0.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "1ae29b1b875d95cc626dae323b45a2ace759969862d96094b2fa6d13bffe20d2",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/termux-tools",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "unzip",
+      "version": "6.0-10",
+      "architecture": "aarch64",
+      "homepage": "https://sourceforge.net/projects/infozip/",
+      "files": 18,
+      "files_sha256": "1f0d38ba4c5ddb6b309974599e82328398c4bfc36905841db56de6cae18cb691",
+      "license_files": [
+        "share/doc/unzip/copyright"
+      ],
+      "license": "BSD",
+      "source_urls": [
+        "https://downloads.sourceforge.net/infozip/unzip60.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "036d96991646d0449ed0aa952e4fbe21b476ce994abc276e49d30e686708bd37",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/unzip",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "util-linux",
+      "version": "2.42.1-4",
+      "architecture": "aarch64",
+      "homepage": "https://en.wikipedia.org/wiki/Util-linux",
+      "files": 248,
+      "files_sha256": "2c370f89e9a9dbdfff3a3ce708d9b195543e5113c96973da8d6547af8edb0491",
+      "license_files": [
+        "share/doc/util-linux/COPYING.BSD-3-Clause",
+        "share/doc/util-linux/COPYING.BSD-4-Clause-UC",
+        "share/doc/util-linux/COPYING.GPL-2.0-or-later",
+        "share/doc/util-linux/COPYING.GPL-3.0-or-later",
+        "share/doc/util-linux/COPYING.ISC",
+        "share/doc/util-linux/COPYING.LGPL-2.1-or-later",
+        "share/doc/util-linux/getopt-example.bash",
+        "share/doc/util-linux/getopt-example.tcsh"
+      ],
+      "license": "GPL-3.0-or-later, GPL-2.0-or-later, LGPL-2.1-or-later, BSD 3-Clause, BSD, ISC",
+      "source_urls": [
+        "https://www.kernel.org/pub/linux/utils/util-linux/v2.42/util-linux-2.42.1.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "82e9158eb12a9b0b569d84e1687fed9dd18fe89ccd8ef5ac3427218a7c0d7f7f",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/util-linux",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "xxhash",
+      "version": "0.8.3-1",
+      "architecture": "aarch64",
+      "homepage": "https://cyan4973.github.io/xxHash/",
+      "files": 28,
+      "files_sha256": "f9d8114c86e7ce40a224229cc8309514be2aa427b08aaa9b188804db6faa6f18",
+      "license_files": [
+        "share/doc/xxhash/copyright"
+      ],
+      "license": "BSD, GPL-2.0",
+      "source_urls": [
+        "https://github.com/Cyan4973/xxHash/archive/refs/tags/v0.8.3.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "aae608dfe8213dfd05d909a57718ef82f30722c392344583d3f39050c7f29a80",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/xxhash",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "xz-utils",
+      "version": "5.8.3",
+      "architecture": "aarch64",
+      "homepage": "https://tukaani.org/xz/",
+      "files": 51,
+      "files_sha256": "0fce291a569413b7e0a00ec2f0fc7e94d5dd6fa6d0bae2a098e8e55c4059f191",
+      "license_files": [],
+      "license": "LGPL-2.1, GPL-2.0, GPL-3.0",
+      "source_urls": [
+        "https://github.com/tukaani-project/xz/releases/download/v5.8.3/xz-5.8.3.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "fff1ffcf2b0da84d308a14de513a1aa23d4e9aa3464d17e64b9714bfdd0bbfb6",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/liblzma",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "zlib",
+      "version": "1.3.2",
+      "architecture": "aarch64",
+      "homepage": "https://www.zlib.net/",
+      "files": 17,
+      "files_sha256": "43cc47e3ba9aaa4ce0867ac017486e259b882f8a717472cb15463e99eafde029",
+      "license_files": [
+        "share/doc/zlib/copyright"
+      ],
+      "license": "ZLIB",
+      "source_urls": [
+        "https://github.com/madler/zlib/releases/download/v1.3.2/zlib-1.3.2.tar.xz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "d7a0654783a4da529d1bb793b7ad9c3318020af77667bcae35f95d0e42a792f3",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/zlib",
+      "recipe_version_matches": true
+    },
+    {
+      "package": "zstd",
+      "version": "1.5.7-1",
+      "architecture": "aarch64",
+      "homepage": "https://github.com/facebook/zstd",
+      "files": 35,
+      "files_sha256": "444c3ca6ca14288124a1d62ee05c14262e8f1eaf61bba99c8bb0f6bab2abf869",
+      "license_files": [],
+      "license": "GPL-2.0",
+      "source_urls": [
+        "https://github.com/facebook/zstd/archive/refs/tags/v1.5.7.tar.gz"
+      ],
+      "source_urls_complete": true,
+      "source_sha256": "37d7284556b20954e56e1ca85b80226768902e2edabd3b649e9e72c0c9012ee3",
+      "recipe": "https://github.com/termux/termux-packages/tree/ac0c611f678d1e9555e3d394616c3fca9995770d/packages/zstd",
+      "recipe_version_matches": true
+    }
+  ]
+}

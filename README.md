@@ -8,7 +8,8 @@ Termux:X11 server. Built for a Pixel 9 on GrapheneOS. Any arm64 Android 9+
 phone should run it.
 
 > Not tested on a Pixel 9 yet. Built and inspected on a workstation; the first
-> device run is the real test. See [GrapheneOS notes](docs/GRAPHENEOS.md).
+> device run is the real test: `scripts/first-run.sh` records it. See
+> [GrapheneOS notes](docs/GRAPHENEOS.md).
 
 ## What you get
 
@@ -47,6 +48,31 @@ adb install -r build/app/outputs/flutter-apk/app-release.apk
 Without `app/android/key.properties` the release build is signed with the
 debug key. See [RELEASING.md](RELEASING.md).
 
+The build compiles the path redirect hook (`libsocket_hook.so`) from
+`app/assets/socket_hook.c` with the NDK, so the SDK needs CMake 3.22.1:
+`sdkmanager "cmake;3.22.1"` if Gradle reports it missing.
+
+## Tests
+
+```bash
+tests/hook/run.sh                   # path redirect hook, on the host (gcc or CC=clang)
+cd app && flutter analyze && flutter test
+```
+
+CI (`.github/workflows/ci.yml`) runs both and builds a debug APK on every push.
+
+## First run on a phone
+
+```bash
+(cd app && flutter build apk --debug)
+scripts/first-run.sh                # installs, launches, records logcat, checks the prefix
+```
+
+The script writes everything to `logs/first-run-<time>/`: logcat split into
+crashes, linker errors and app errors, files that still name
+`/data/data/com.termux`, and a smoke test of the hook. The prefix checks need a
+debug build, because they read the app's files with `run-as`.
+
 ## Keys
 
 `Mod` is Super.
@@ -77,7 +103,10 @@ app/                         Flutter app + Android runtime (Kotlin)
 dots-overrides/              phone-specific files that win over piercing-dots
 scripts/sync-dots.sh         refresh dots/ from a piercing-dots checkout
 scripts/fetch-bootstrap.sh   download + verify the Termux bootstrap
-docs/                        GrapheneOS notes
+scripts/bootstrap-manifest.py  write docs/bootstrap-manifest.json (packages, licenses, sources)
+scripts/first-run.sh         adb first run: install, logcat, leftover path scan, hook smoke test
+tests/hook/                  host tests for the path redirect hook
+docs/                        GrapheneOS notes, bootstrap manifest
 ```
 
 User edits to nvim, kitty, yazi and the shell survive app updates. The i3,

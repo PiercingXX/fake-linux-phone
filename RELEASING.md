@@ -30,17 +30,35 @@ CI can use the environment variables `FAKELINUX_KEYSTORE`,
 instead. Without a key the release build falls back to the debug key; such an
 APK installs fine but cannot update a published release.
 
-Releases up to v1.1.0 were signed with a debug key, so users on those versions
-must install the first key-signed release manually once. From then on updates
-install from inside the app.
+No release has been published yet. Sign the first one (v0.1.0) with the
+release key, because a later key change forces every user to uninstall and
+reinstall.
+
+## Before the first public release
+
+`COMPLIANCE.md` lists licensing items that are still open. Publishing an APK
+distributes GPL binaries, so close those items (or decide how to handle them)
+before the first public release.
 
 ## Each release
 
-1. Bump `version:` in `app/pubspec.yaml`, both parts: `1.2.0+3` (name + build number).
-2. Build: `cd app && flutter build apk --release`
-3. Create a GitHub release on `PiercingXX/fake-linux-phone` with tag `v1.2.0` (must match the
+1. Bump `version:` in `app/pubspec.yaml`, both parts: `0.2.0+2` (name + build number).
+   The build number must go up every release or Android refuses the update.
+2. Check: CI is green on the commit you are releasing, or run locally:
+   `tests/hook/run.sh`, then in `app/`: `flutter analyze` and `flutter test`.
+3. Build from a clean checkout:
+   ```bash
+   scripts/fetch-bootstrap.sh
+   cd app && flutter build apk --release
+   ```
+   The build compiles `libsocket_hook.so` with the NDK and CMake 3.22.1
+   (`sdkmanager "cmake;3.22.1"` if Gradle cannot find it).
+4. If the bootstrap changed, regenerate `docs/bootstrap-manifest.json` with
+   `scripts/bootstrap-manifest.py` and update the hashes in `COMPLIANCE.md`.
+5. Create a GitHub release on `PiercingXX/fake-linux-phone` with tag `v0.2.0` (must match the
    version name) and attach `app/build/app/outputs/flutter-apk/app-release.apk`.
-   The first `.apk` asset is what the app downloads.
-4. The release notes are shown in the in-app update sheet; keep them short.
+   The first `.apk` asset is what the app downloads. Attach the source archive for the
+   same tag beside it (see `COMPLIANCE.md`).
+6. The release notes are shown in the in-app update sheet; keep them short.
 
 Drafts and pre-releases are ignored by the update check.

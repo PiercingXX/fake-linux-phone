@@ -36,3 +36,4 @@ local.properties
 
 # Stock Termux bootstrap, fetched by scripts/fetch-bootstrap.sh
 app/assets/bootstrap-aarch64.zip
+/logs/
