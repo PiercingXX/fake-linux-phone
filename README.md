@@ -21,6 +21,9 @@ phone should run it.
 - **Colemak** via `setxkbmap`, caps lock as backspace
 - Android apps listed in rofi, so `Mod+Space` launches them too
 - Optional apps (Firefox, Code OSS, Node) from the in-app catalog
+- **External monitor**: plug in a USB-C monitor or dock and the desktop moves to it at
+  native resolution, with the phone as a touchpad (see
+  [External display](docs/GRAPHENEOS.md#external-display), not yet tried on a device)
 
 Everything runs in Termux's userspace on the phone's own kernel. No emulation.
 
@@ -75,7 +78,9 @@ debug build, because they read the app's files with `run-as`.
 
 ## Keys
 
-`Mod` is Super.
+`Mod` is Super. On a hardware keyboard, Android keeps Super for itself until you turn on
+the optional **FakeLinux Super key** accessibility service
+(see [Super key](docs/GRAPHENEOS.md#super-key)).
 
 | Keys | Action |
 |---|---|

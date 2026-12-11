@@ -18,6 +18,7 @@ import android.view.SurfaceHolder
 import android.view.ViewGroup
 import android.view.View
 import android.view.MotionEvent
+import android.view.KeyEvent
 import android.view.inputmethod.InputMethodManager
 import android.widget.FrameLayout
 import android.widget.LinearLayout
@@ -32,6 +33,7 @@ import android.content.Intent
 import android.content.res.ColorStateList
 import com.piercingxx.linux.R
 import com.piercingxx.linux.service.FakeLinuxService
+import com.piercingxx.linux.service.KeyInterceptorService
 import com.termux.x11.MainActivity as TermuxMainActivity
 import com.termux.x11.LorieView
 import com.piercingxx.linux.runtime.LinuxRuntime
@@ -54,6 +56,7 @@ class DesktopActivity : Activity() {
     private lateinit var placeholder: FrameLayout
     private var x11ServiceClient: X11ServiceClient? = null
     private var inputController: X11InputController? = null
+    private var externalDisplay: ExternalDisplayController? = null
     private var inputModeButton: Button? = null
     private var controlOverlay: LinearLayout? = null
     private var collapsedControl: View? = null
@@ -163,8 +166,23 @@ class DesktopActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        KeyInterceptorService.desktopInFront = true
         enableImmersiveMode()
         restartSessionIfStopped()
+        externalDisplay?.refresh()
+    }
+
+    /**
+     * While the desktop is on a monitor, the phone-screen touchpad has focus instead of
+     * LorieView, so hand hardware keyboard keys to the X server here.
+     */
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        if (externalDisplay?.isOnMonitor == true && event.device?.isVirtual == false &&
+            TermuxMainActivity.getInstance().handleKey(event)
+        ) {
+            return true
+        }
+        return super.dispatchKeyEvent(event)
     }
 
     private fun isSessionRunning(): Boolean =
@@ -204,6 +222,7 @@ class DesktopActivity : Activity() {
     }
 
     override fun onPause() {
+        KeyInterceptorService.desktopInFront = false
         clipboardSync?.stop()
         super.onPause()
     }
@@ -261,6 +280,14 @@ class DesktopActivity : Activity() {
         loadingOverlay?.bringToFront()
         Log.i(TAG, "LorieView added to placeholder")
 
+        externalDisplay = ExternalDisplayController(
+            activity = this,
+            phoneContainer = placeholder,
+            lorieView = lorieView!!,
+            inputController = { inputController },
+            onPlacementChanged = ::onDesktopPlacementChanged,
+        ).also { it.start() }
+
         // Start X server only after the Surface is actually created/changed.
         surfaceCallback = object : SurfaceHolder.Callback {
             override fun surfaceCreated(holder: SurfaceHolder) {
@@ -281,6 +308,19 @@ class DesktopActivity : Activity() {
                 Log.i(TAG, "LorieView surfaceDestroyed")
             }
         }.also { lorieView!!.holder.addCallback(it) }
+    }
+
+    /** The phone controls drive LorieView on the phone screen; hide them while it is on a monitor. */
+    private fun onDesktopPlacementChanged(onMonitor: Boolean) {
+        if (onMonitor) {
+            hideKeyboard()
+            controlOverlay?.visibility = View.INVISIBLE
+            collapsedControl?.visibility = View.INVISIBLE
+            extraKeysBar?.visibility = View.GONE
+        } else if (desktopRevealed && loadingOverlay?.visibility != View.VISIBLE) {
+            setControlsCollapsed(true)
+        }
+        loadingOverlay?.takeIf { it.visibility == View.VISIBLE }?.bringToFront()
     }
 
     private fun connectToX11Service() {
@@ -315,7 +355,13 @@ class DesktopActivity : Activity() {
             inputController = X11InputController(lorieView!!, onThreeFingerTap = ::toggleKeyboard)
         }
         addDesktopControls()
-        lorieView?.requestFocus()
+        if (externalDisplay?.isOnMonitor == true) {
+            // The monitor was connected before input was ready.
+            inputController?.phoneIsTouchpad = true
+            onDesktopPlacementChanged(true)
+        } else {
+            lorieView?.requestFocus()
+        }
         if (shouldStartSession) {
             startDesktopSessionIfRequested()
         } else {
@@ -750,9 +796,11 @@ class DesktopActivity : Activity() {
                 ?.withEndAction {
                     loadingOverlay?.visibility = View.GONE
                     logoAnimator?.stop()
-                    collapsedControl?.visibility = View.VISIBLE
-                    collapsedControl?.bringToFront()
-                    lorieView?.requestFocus()
+                    if (externalDisplay?.isOnMonitor != true) {
+                        collapsedControl?.visibility = View.VISIBLE
+                        collapsedControl?.bringToFront()
+                        lorieView?.requestFocus()
+                    }
                 }
                 ?.start()
         }
@@ -791,6 +839,8 @@ class DesktopActivity : Activity() {
         loadingMessageHandler.removeCallbacks(loadingEstimateTicker)
         surfaceCallback?.let { callback -> lorieView?.holder?.removeCallback(callback) }
         surfaceCallback = null
+        externalDisplay?.stop()
+        externalDisplay = null
         inputController?.dispose()
         inputController = null
         x11ServiceClient?.disconnect()
