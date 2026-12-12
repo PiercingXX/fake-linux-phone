@@ -13,8 +13,9 @@ import java.util.zip.ZipInputStream
  * Core Linux runtime engine.
  *
  * Runs native Termux Linux on Android without PRoot.
- * Uses a C hook (libsocket_hook.so) via LD_PRELOAD to redirect file operations
- * and Unix socket connections from /data/data/com.termux/files/usr to FakeLinux's prefix.
+ * Uses a C hook (libsocket_hook.so, built from app/assets/socket_hook.c) via LD_PRELOAD to
+ * redirect file, directory, exec and Unix socket calls from /data/data/com.termux/... and the
+ * FHS paths (/usr, /bin, /tmp, ...) to FakeLinux's prefix. Host tests: tests/hook/run.sh.
  */
 class LinuxRuntime(private val context: Context) {
 
@@ -330,30 +331,61 @@ class LinuxRuntime(private val context: Context) {
         Log.i(TAG, "Bootstrap extraction complete")
     }
 
+    /**
+     * Installs the libsocket_hook.so that ships in the APK as $PREFIX/lib/libsocket_hook.so.
+     *
+     * Runs on every launch so an app update also updates the hook. The file is replaced by
+     * rename, never rewritten in place: running desktop processes have it mapped through
+     * LD_PRELOAD, and truncating a mapped library crashes them with SIGBUS.
+     */
     private fun ensureSocketHookPrebuilt() {
         try {
             val libDir = File(prefixDir, "lib")
             libDir.mkdirs()
             val destHook = File(libDir, "libsocket_hook.so")
-            if (destHook.exists()) return
-
-            // Find the hook in jniLibs
-            val abi = android.os.Build.SUPPORTED_ABIS.firstOrNull() ?: "arm64-v8a"
-            val jniDir = File(context.applicationInfo.nativeLibraryDir)
-            val srcHook = File(jniDir, "libsocket_hook.so")
-            if (srcHook.exists()) {
-                srcHook.inputStream().use { input ->
-                    destHook.outputStream().use { output ->
-                        input.copyTo(output)
-                    }
-                }
-                destHook.setExecutable(true, false)
-                Log.i(TAG, "Copied prebuilt socket hook to ${destHook.absolutePath}")
-            } else {
-                Log.w(TAG, "Prebuilt socket hook not found in jniLibs at ${srcHook.absolutePath}")
+            val srcHook = File(context.applicationInfo.nativeLibraryDir, "libsocket_hook.so")
+            if (!srcHook.isFile) {
+                Log.w(TAG, "Bundled socket hook not found at ${srcHook.absolutePath}")
+                return
             }
+            if (destHook.isFile && sameContent(srcHook, destHook)) return
+
+            replaceAtomically(destHook) { tmp -> srcHook.copyTo(tmp, overwrite = true) }
+            // A hook compiled on the device from older source is stale now.
+            File(libDir, ".socket_hook_build").delete()
+            Log.i(TAG, "Installed bundled socket hook at ${destHook.absolutePath}")
         } catch (e: Exception) {
-            Log.e(TAG, "Failed to copy prebuilt socket hook: ${e.message}")
+            Log.e(TAG, "Failed to install bundled socket hook: ${e.message}")
+        }
+    }
+
+    private fun sameContent(a: File, b: File): Boolean {
+        if (a.length() != b.length()) return false
+        fun digest(file: File): ByteArray {
+            val md = java.security.MessageDigest.getInstance("SHA-256")
+            file.inputStream().use { input ->
+                val buffer = ByteArray(64 * 1024)
+                while (true) {
+                    val n = input.read(buffer)
+                    if (n <= 0) break
+                    md.update(buffer, 0, n)
+                }
+            }
+            return md.digest()
+        }
+        return digest(a).contentEquals(digest(b))
+    }
+
+    /** Writes [target] through a temporary sibling and renames it into place. */
+    private fun replaceAtomically(target: File, write: (File) -> Unit) {
+        val tmp = File(target.parentFile, ".${target.name}.${android.os.Process.myPid()}.tmp")
+        try {
+            write(tmp)
+            tmp.setReadable(true, false)
+            tmp.setExecutable(true, false)
+            android.system.Os.rename(tmp.absolutePath, target.absolutePath)
+        } finally {
+            tmp.delete()
         }
     }
 
@@ -972,6 +1004,13 @@ class LinuxRuntime(private val context: Context) {
 
     // ── C Socket Hook Native Compilation ──
     fun compileSocketHook() {
+        // The APK ships libsocket_hook.so built from this same source, so compiling on the device
+        // is only a fallback for builds without it. Without this check every session start would
+        // rebuild the hook once clang is installed, and the next launch would swap it back.
+        if (File(context.applicationInfo.nativeLibraryDir, "libsocket_hook.so").isFile) {
+            ensureSocketHookPrebuilt()
+            return
+        }
         val hookC = File(tmpDir, "socket_hook.c")
         val hookBuildC = File(tmpDir, "socket_hook_build.c")
         val hookSo = File(prefixDir, "lib/libsocket_hook.so")
@@ -1008,12 +1047,14 @@ class LinuxRuntime(private val context: Context) {
         val clang = File(prefixDir, "bin/clang")
         if (clang.exists()) {
             Log.i(TAG, "Compiling socket_hook.c natively using clang...")
+            // Build next to the live hook and rename it into place (see ensureSocketHookPrebuilt).
+            val hookTmp = File(hookSo.parentFile, ".${hookSo.name}.build.tmp")
             val compileCmd = listOf(
                 clang.absolutePath,
-                "-shared", "-fPIC",
+                "-shared", "-fPIC", "-O2",
                 hookBuildC.absolutePath,
                 "-I", tmpDir.absolutePath,
-                "-o", hookSo.absolutePath,
+                "-o", hookTmp.absolutePath,
                 "-ldl", "-llog"
             )
             try {
@@ -1028,10 +1069,13 @@ class LinuxRuntime(private val context: Context) {
                 val process = pb.start()
                 val log = process.inputStream.bufferedReader().readText()
                 val exitCode = process.waitFor()
-                if (exitCode == 0) {
+                if (exitCode == 0 && hookTmp.isFile) {
+                    hookTmp.setExecutable(true, false)
+                    android.system.Os.rename(hookTmp.absolutePath, hookSo.absolutePath)
                     buildMarker.writeText(buildSignature)
                     Log.i(TAG, "Native compilation of libsocket_hook.so successful!")
                 } else {
+                    hookTmp.delete()
                     Log.e(TAG, "Native compilation failed (code $exitCode): $log")
                 }
             } catch (e: Exception) {

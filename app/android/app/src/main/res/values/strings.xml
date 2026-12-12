@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_interceptor_label">FakeLinux Super key</string>
+    <string name="key_interceptor_description">Sends the Super key and Super shortcuts from a physical keyboard to the Linux desktop (i3) instead of Android. It only acts while the FakeLinux desktop is open, and it does not read anything on your screen.</string>
+</resources>
