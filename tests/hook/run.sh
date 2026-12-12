@@ -47,7 +47,8 @@ printf '#!/usr/bin/env sh\necho "hello:$1"\n' > "$prefix/bin/hello-env"
 printf '#!/bin/sh -e\necho "hello:$1"\n' > "$prefix/bin/hello-bin-sh"
 printf '#!/data/data/com.termux/files/usr/bin/sh\necho "$HOOKTEST_ENV"\n' \
     > "$prefix/bin/hello-printenv"
-chmod 755 "$prefix/bin/"*
+# Only the scripts: chmod follows the sh and env symlinks to the system binaries.
+find "$prefix/bin" -maxdepth 1 -type f -exec chmod 755 {} +
 
 # Everything the test spawns sees the same world the phone does.
 env -i \
